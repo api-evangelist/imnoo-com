@@ -1,4 +1,4 @@
-# Drawing Anonymizer
+# Imnoo AG
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,29 +64,106 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Drawing Anonymizer is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Imnoo AG provides AI‑driven calculation and anonymization tools for CNC manufacturing. Their platform offers a suite of free KI‑tools such as metric‑inch converters, inspection‑plan generators, and a drawing anonymizer that lets users share technical drawings without exposing customer data. Imnoo’s services target manufacturers needing precise cost estimates and secure data handling, with additional modules like PMI Studio, STEP conversion, and DFM analysis. The company is based in Switzerland and serves an international market through its web portal.
 
-**Areas:** Company
+**Areas:** Manufacturing · AI · CNC · Cost Estimation · Data Anonymization
 
-## Drawing Anonymizer on APIs.io
+## Imnoo AG on APIs.io
 
-Everything profiled for Drawing Anonymizer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/imnoo-com/](https://apis.io/providers/imnoo-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Imnoo AG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/imnoo-com/](https://apis.io/providers/imnoo-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Drawing Anonymizer API](https://apis.io/apis/imnoo-com/drawing-anonymizer-api/) — API for the Drawing Anonymizer tool, which anonymizes CNC drawing files to protect customer data.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Imnoo AG Domain Security](https://apis.io/security/imnoo-com/imnoo-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Imnoo AG Plans Pricing](https://apis.io/plans/imnoo-com/imnoo-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://imnoo.com/)
+- [Documentation](https://www.imnoo.com/de/funktionen?hsLang=de)
+- [Support](https://help.imnoo.com/portal/de/home)
+- [Terms of service](https://www.imnoo.com/en/terms-and-conditions)
+- [Privacy policy](https://www.imnoo.com/en/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/imnoo-com/](https://apis.io/providers/imnoo-com/).
+**Kin Score 18.2** — emerging · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 14.0 |
+| Access clarity | 50.6 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/imnoo-com/](https://apis.io/providers/imnoo-com/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Drawing Anonymizer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Imnoo AG: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
